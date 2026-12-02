@@ -5,7 +5,11 @@ plugins {
 
 android {
     namespace = "io.rebble.pebblekit2.sample"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
     defaultConfig {
         applicationId = "io.rebble.pebblekit2.sample"
